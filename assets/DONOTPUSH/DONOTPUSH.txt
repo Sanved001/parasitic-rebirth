@@ -1,0 +1,1 @@
+this folder should contain the 'assets' folder. Not to be pushed to GitHub.
