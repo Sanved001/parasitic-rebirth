@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://crcye7ko4xlhi"]
+
+[ext_resource type="Script" uid="uid://btmedwcqx2npq" path="res://scenes/enemies/Test_Enemy/test_enemy.gd" id="1_5fplt"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_5fplt"]
+size = Vector2(32, 32)
+
+[node name="Test_Enemy" type="CharacterBody2D" unique_id=2135037828]
+collision_layer = 4
+script = ExtResource("1_5fplt")
+
+[node name="EnemySprite" type="Node2D" parent="." unique_id=182755639]
+
+[node name="ColorRect" type="ColorRect" parent="EnemySprite" unique_id=1959372463]
+offset_left = -16.0
+offset_top = -16.0
+offset_right = 16.0
+offset_bottom = 16.0
+color = Color(1, 0, 0, 1)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1796745435]
+shape = SubResource("RectangleShape2D_5fplt")
