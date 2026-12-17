@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://c48puamvhodpx" path="res://scenes/player/player.gd" id="1_8afob"]
 [ext_resource type="Texture2D" uid="uid://cltla1syckgch" path="res://icon.svg" id="2_dovo2"]
+[ext_resource type="Script" uid="uid://ciyc4a1n5e5op" path="res://scenes/player/player_health_manager.gd" id="3_gmlin"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_x7p2l"]
 size = Vector2(32.75, 32.5)
@@ -20,3 +21,10 @@ zoom = Vector2(2, 2)
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1052513688]
 scale = Vector2(0.25, 0.25)
 texture = ExtResource("2_dovo2")
+
+[node name="PlayerHealthManager" type="Node2D" parent="." unique_id=1422029628]
+script = ExtResource("3_gmlin")
+
+[node name="GracePeriodTimer" type="Timer" parent="PlayerHealthManager" unique_id=524901046]
+wait_time = 0.2
+one_shot = true

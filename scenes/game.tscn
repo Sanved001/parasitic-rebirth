@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://dp5khphxubfg8" path="res://scenes/game.gd" id="1_lnu2h"]
 [ext_resource type="PackedScene" uid="uid://t1j1iq8kvkra" path="res://scenes/levels/test_level/test_level.tscn" id="2_yqjtg"]
 [ext_resource type="PackedScene" uid="uid://cv4ymx1ikd8p7" path="res://scenes/dialog menu/dialogue menu.tscn" id="3_lnu2h"]
+[ext_resource type="PackedScene" uid="uid://5erp61ggy1gw" path="res://scenes/Game UI/game_ui.tscn" id="4_lbhrr"]
 
 [node name="Game" type="Node2D" unique_id=1396728771]
 script = ExtResource("1_lnu2h")
@@ -10,3 +11,5 @@ script = ExtResource("1_lnu2h")
 [node name="Test_Level" parent="." unique_id=1361595143 instance=ExtResource("2_yqjtg")]
 
 [node name="DialogueMenu" parent="." unique_id=1929197057 instance=ExtResource("3_lnu2h")]
+
+[node name="Game_UI" parent="." unique_id=610990553 instance=ExtResource("4_lbhrr")]

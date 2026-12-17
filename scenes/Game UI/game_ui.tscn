@@ -1,0 +1,33 @@
+[gd_scene format=3 uid="uid://5erp61ggy1gw"]
+
+[ext_resource type="Script" uid="uid://din5tbn63g8yf" path="res://scenes/Game UI/ui_health_bar.gd" id="1_ai0mu"]
+
+[node name="Game_UI" type="CanvasLayer" unique_id=610990553]
+
+[node name="HealthBar" type="Node2D" parent="." unique_id=2043570714]
+script = ExtResource("1_ai0mu")
+
+[node name="HealthBarBase" type="ColorRect" parent="HealthBar" unique_id=1473395896]
+offset_left = 10.0
+offset_top = 10.0
+offset_right = 610.0
+offset_bottom = 60.0
+
+[node name="HealthBarYellow" type="ColorRect" parent="HealthBar" unique_id=407705188]
+offset_left = 15.0
+offset_top = 15.0
+offset_right = 605.0
+offset_bottom = 55.0
+color = Color(1, 0.8156863, 0, 1)
+
+[node name="HealthBarRed" type="ColorRect" parent="HealthBar" unique_id=1062098318]
+offset_left = 15.0
+offset_top = 15.0
+offset_right = 605.0
+offset_bottom = 55.0
+color = Color(1, 0.14509805, 0, 1)
+
+[node name="Red_Helath_Moving" type="Timer" parent="HealthBar" unique_id=2200667]
+one_shot = true
+
+[connection signal="timeout" from="HealthBar/Red_Helath_Moving" to="HealthBar" method="_on_red_helath_moving_timeout"]
